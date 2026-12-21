@@ -183,8 +183,8 @@ footer p{margin:0}
 
 <section class="band" id="edificios">
   <div class="wrap">
-    <h2>Lo que cuidamos en los edificios de Providencia</h2>
-    <p class="muted">Además de la <a href="/#servicio">administración completa</a>, ponemos el foco en lo que más pesa según el tipo de edificio.</p>
+    <h2>Lo que cuidamos en las comunidades de Providencia</h2>
+    <p class="muted">Además de la <a href="/#servicio">administración completa</a>, ponemos el foco en lo que más pesa según el tipo de comunidad.</p>
     <div class="two"><div class="card"><h3>Edificios con más años</h3><p style="margin-bottom:.8em">Muchas comunidades de Providencia tienen ascensores, bombas, redes de gas e instalaciones eléctricas con décadas de uso.</p><ul class="list"><li>Mantenciones calendarizadas y certificaciones al día, como la de ascensores (Ley 20.296).</li><li>Un plan de reparaciones mayores con presupuesto y fondo de reserva, para que no lleguen de sorpresa a los gastos comunes.</li><li>Revisión de contratos de mantención: qué se paga, qué se hace y con qué frecuencia.</li></ul></div><div class="card"><h3>Departamentos en arriendo</h3><p style="margin-bottom:.8em">En los edificios cerca del metro hay muchos departamentos arrendados, a veces por pocos días.</p><ul class="list"><li>Normas del reglamento de copropiedad comunicadas a propietarios y arrendatarios.</li><li>Conserjería con registro de ingresos y protocolos claros para la rotación de residentes.</li><li>Cobranza que llega al propietario, aunque quien viva sea otra persona.</li></ul></div><div class="card"><h3>Comunidades pequeñas</h3><p style="margin-bottom:.8em">En un edificio de 30 o 40 departamentos, cada deuda y cada gasto pesa más en la cuota de todos.</p><ul class="list"><li>Cobranza temprana y convenios de pago antes de que la deuda crezca.</li><li>Gastos revisados línea por línea en el informe mensual.</li><li>Cotizaciones comparadas antes de contratar un servicio o una reparación.</li></ul></div><div class="card"><h3>Torres grandes</h3><p style="margin-bottom:.8em">Con más de 100 departamentos y amplios espacios comunes, el orden diario marca la diferencia.</p><ul class="list"><li>Turnos del personal ajustados a la Ley de 40 horas, con remuneraciones y cotizaciones al día.</li><li>Uso de espacios comunes y reservas con reglas claras.</li><li>Indicadores mensuales para el Comité: morosidad, presupuesto, mantenciones y tiempos de respuesta.</li></ul></div></div>
   </div>
 </section>
@@ -227,6 +227,7 @@ footer p{margin:0}
   <div class="wrap">
     <h2>Preguntas de comités de Providencia</h2>
     <div id="preguntas"><details><summary>¿La reunión puede ser en nuestro edificio?</summary><p>Sí. La hacemos en el día y lugar que prefiera el Comité, también en el mismo edificio.</p></details><details><summary>¿Qué revisan en el chequeo gratuito?</summary><p>Recorremos los espacios comunes y revisamos los documentos que tenga el Comité: rendiciones, contratos de mantención, certificaciones y deudas. En 10 días entregamos un informe con hallazgos y mejoras priorizadas.</p></details><details><summary>¿Tenemos que avisarle a la administración actual?</summary><p>No. El chequeo se hace sin pedir nada a la administración actual.</p></details><details><summary>¿Atienden condominios de casas además de edificios?</summary><p>Sí, administramos edificios y condominios. Cuéntenos cómo es su comunidad y vemos juntos qué necesita.</p></details></div>
+    <p class="muted" style="margin-top:22px">También atendemos <a href="/administracion-edificios-las-condes">Las Condes</a> · <a href="/administracion-edificios-nunoa">Ñuñoa</a>.</p>
   </div>
 </section>
 
@@ -238,7 +239,7 @@ footer p{margin:0}
     </div>
     <div class="cta">
       <a data-c="whatsapp-contacto" class="btn b1" href="https://wa.me/56999092669?text=Hola%2C%20quiero%20pedir%20el%20chequeo%20gratuito%20para%20nuestro%20edificio%20en%20Providencia.">Escribir por WhatsApp</a>
-      <a data-c="correo-contacto" class="btn b2" href="mailto:marionelson@manon.cl?subject=Edificio%20en%20Providencia">Enviar un correo</a>
+      <a data-c="correo-contacto" class="btn b2" href="mailto:marionelson@manon.cl?subject=Chequeo%20gratuito%20para%20un%20edificio%20en%20Providencia">Enviar un correo</a>
     </div>
   </div>
 </section>
@@ -246,15 +247,16 @@ footer p{margin:0}
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
     <a href="/"><img src="logo-blanco.png" alt="Manon" width="320" height="124"></a>
-    <p>© 2026 Manon Group SpA · Administración de edificios y condominios · Providencia, Santiago</p>
+    <p>© 2026 Manon Group SpA · Administración de edificios y condominios · Santiago</p>
   </div>
 </footer>
 
 <script>
 {
   /* Medición sin cookies: clics a WhatsApp y correo, y preguntas abiertas, con el prefijo de la página. */
+  const pref='providencia-';
   const variante=document.body.dataset.variante||'a';
-  const contar=(nombre)=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'providencia-'+nombre+'-v'+variante,title:'providencia-'+nombre,event:true})}catch(e){}};
+  const contar=(nombre)=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:pref+nombre+'-v'+variante,title:pref+nombre,event:true})}catch(e){}};
   for(const a of document.querySelectorAll('a[data-c]'))a.addEventListener('click',()=>contar(a.dataset.c));
   const qs=[...document.querySelectorAll('details')];
   for(const d of qs)d.addEventListener('toggle',()=>{if(d.open)contar('pregunta-'+(qs.indexOf(d)+1))});
